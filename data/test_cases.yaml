@@ -1,0 +1,23 @@
+invalid_user_payloads:
+  - case_id: missing_name
+    payload:
+      email: "missing.name@example.com"
+    expected_status: 422
+    expected_error: "name is required"
+  - case_id: blank_name
+    payload:
+      name: "   "
+      email: "blank.name@example.com"
+    expected_status: 422
+    expected_error: "name is required"
+  - case_id: missing_email
+    payload:
+      name: "No Email"
+    expected_status: 422
+    expected_error: "valid email is required"
+  - case_id: invalid_email
+    payload:
+      name: "Bad Email"
+      email: "not-an-email"
+    expected_status: 422
+    expected_error: "valid email is required"
