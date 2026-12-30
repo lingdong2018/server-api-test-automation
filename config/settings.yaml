@@ -1,0 +1,6 @@
+# Empty base_url means: start the bundled demo server for the test session.
+base_url: ""
+# Demo-only token. Override with the API_TOKEN environment variable elsewhere.
+api_token: "demo-token"
+request_timeout: 5
+health_response_budget_ms: 1000
